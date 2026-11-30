@@ -1381,4 +1381,31 @@ export const devLogEntries: DevLogEntry[] = [
       ],
     },
   },
+
+
+  {
+    slug: 'docs-site',
+    title: 'Documentation',
+    date: '2026-11-30',
+    summary:
+      'Creating a new documentation website',
+    models: ['gpt-6.2-sol'],
+    metrics: {
+      userMessages: 15,
+      assistantMessages: 363,
+      toolCalls: 636,
+      totalCostUsd: 6.6551,
+    },
+    description: {
+      keyChanges: [
+        'Moved docs from markdown into a **documentation website** (static HTML in the `docs/` directory of the main repo)',
+      ],
+      agentSuccesses: [
+        'Agent generated clear instructions to pass to another image-generation agent (using MIT `ChatGPT` enterprise), to create nice **diagrams** quickly',
+      ],
+      agentFailures: [
+        'Agents tend to create extremely verbose documentation',
+      ],
+    },
+  },
 ]; 
