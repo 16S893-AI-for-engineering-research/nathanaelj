@@ -115,7 +115,7 @@ export const devLogEntries: DevLogEntry[] = [
       ],
       agentFailures: [
         'These larger agents actually went too far \'above and beyond\', adding features that I did not ask for that **over-complicated** the page and had to be removed',
-        'My wifi cut out a couple of times, interrupting our conversations',
+        'My Wi-Fi cut out a couple of times, interrupting our conversations',
         'Again, it took several attempts for the agent to understand and fix a relatively simple **padding issue**',
       ],
     },
@@ -127,7 +127,7 @@ export const devLogEntries: DevLogEntry[] = [
     title: 'Presentation Slides Feature',
     date: '2026-09-16',
     summary:
-      'Added a presentation slides feature, inspired by the class-repo',
+      'Added a presentation slides feature inspired by the class repo',
     models: ['opus-5', 'sonnet-5'],
     metrics: {
       userMessages: 2,
@@ -208,7 +208,7 @@ export const devLogEntries: DevLogEntry[] = [
         '(With a lot of hand-holding) made some really nice diagrams on the Background page',
       ],
       agentFailures: [
-        'Was  useless at creating a **geometry**/ diagram representative of an aircraft, even with some reference material',
+        'Was useless at creating a **geometry**/ diagram representative of an aircraft, even with some reference material',
         '`Gemini-3.8 Flash` rapidly increased in cost as conversation length increased. This became much more expensive than I anticipated.',
       ],
     },
@@ -262,10 +262,10 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        'Reproduced results from a paper (to the best extent possible). Wrote up a summary in `projects/reproducing-work`.',
+        'Reproduced results from a paper (to the best extent possible). Wrote up a summary in `/project/reproducing-work`.',
         'Adjusted `figure-styling` skill to fit website design choices',
         'Used `Sol` for **planning and skeleton**, then implemented with `Terra`',
-        '`tdd` (**test-driven design**) skill was effective for codebase planning',
+        '`tdd` (**test-driven development**) skill was effective for codebase planning',
         'Discovered **missing information in literature**',
       ],
       agentSuccesses: [
@@ -275,7 +275,7 @@ export const devLogEntries: DevLogEntry[] = [
       ],
       agentFailures: [
         'Tried to use `haiku-4.5` to modify the plan to produce the plot using two different formats, but it had a very **difficult time editing** the markdown files and ended up writing a Python script to find & replace files, instead of using the edit tool.',
-        'One again (see Portfolio Setup `dev-log` entry), Haiku created way **too many markdown documentation files**. This cluttered up the repository compared to the clean plan.',
+        'Once again (see Portfolio Setup `dev-log` entry), Haiku created way **too many markdown documentation files**. This cluttered up the repository compared to the clean plan.',
         'When investigating the small difference in curvature, `Terra` spent a long time trying to view the difference itself, rather than just trusting what I had described.',
         'Agents struggled when **sandboxing** restricted access to tools (`uv`, `python`, etc.). I should handle this better in the future',
         'It seems that this figure **cannot be reproduced** exactly based on the description in the paper (despite looking in several of its references, too)',
@@ -406,7 +406,7 @@ export const devLogEntries: DevLogEntry[] = [
       ],
       agentFailures: [
         'Used over **$20** in a single prompt (including sub-agents) to develop what should have been a very simple test between different languages. This was a bit over-the-top; I probably should\'ve instructed it to keep things more simple...',
-        'Still gets consistently confused by **sandboxing** and doesn\'t realize its not running on the machine with GPUs',
+        'Still gets consistently confused by **sandboxing** and doesn\'t realize it\'s not running on the machine with GPUs',
       ],
     },
   },
@@ -433,7 +433,7 @@ export const devLogEntries: DevLogEntry[] = [
       agentSuccesses: [
         'Excellent at following well-written `backlog` tasks',
         'Was **honest** when it knew that it could access files I had told it were sandboxed',
-        'Implemented excellent **logging** functions and followed my architectural decisions. I am very pleased with the time spent architecting the code, as it hade made implementation smooth so far',
+        'Implemented excellent **logging** functions and followed my architectural decisions. I am very pleased with the time spent architecting the code, as it has made implementation smooth so far',
         'Implemented vastly more **robust code** (especially for mesh file IO) than I would have done myself (clear error messages and input validation)',
       ],
       agentFailures: [
@@ -459,7 +459,7 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        'Implemented a first-pass of the initial attachment simulation stage',
+        'Implemented a first pass of the initial attachment simulation stage',
         'Produced first (partial) results (and they look correct!)',
       ],
       agentSuccesses: [
@@ -468,7 +468,7 @@ export const devLogEntries: DevLogEntry[] = [
         'Identified literature gaps and recorded them in `LIT_GAPS.md`. Also left unanswered questions in an outstanding backlog task',
       ],
       agentFailures: [
-        'First-pass implemnentation is much slower than my existing (human-written) codebase, when executing on GPU. I need to review this',
+        'First-pass implementation is much slower than my existing (human-written) codebase, when executing on GPU. I need to review this',
       ],
     },
   },
@@ -490,13 +490,13 @@ export const devLogEntries: DevLogEntry[] = [
     description: {
       keyChanges: [
         'Added `CODEMAP.xml` (agent-generated) to make it easier (and quicker) for agents to find the correct files (inspired by Bjarni)',
-        'Identified key blockers to initial attachment performance and costructed an **acceleration** plan',
+        'Identified key blockers to initial attachment performance and constructed an **acceleration** plan',
         '**Accelerated** initial attachment code by several orders of magnitude (not fully profiled, but estimated around 10-100x faster)',
         'Acceleration changed **GPU utilization** from around 10% to 100% during initial attachment simulation',
       ],
       agentSuccesses: [
         'Comprehensively reviewed GPU code **architecture** (WARP kernels) and created a `backlog` task with many sub-tasks (this was **expensive** but worthwhile)',
-        'Acceleration was completed \'single shot\' by an orchesterator launching several **sub-agents**. `backlog` sub-tasks enabled efficient, and dependency-aware orchestration',
+        'Acceleration was completed \'single shot\' by an orchestrator launching several **sub-agents**. `backlog` sub-tasks enabled efficient, dependency-aware orchestration',
       ],
       agentFailures: [
         'First pass implementation put too much weight on obtaining bitwise-identical results for the bisection algorithm (part of our verification procedure), which resulted in vastly less **parallelization** than desired',
@@ -529,7 +529,7 @@ export const devLogEntries: DevLogEntry[] = [
         '(Following the failure recorded below), successfully added a **steering prompt** to store current status when pausing implementation of a long-duration task. The agent created a resume procedure in a `backlog` task',
       ],
       agentFailures: [
-        'One task took too long and I had to move my laptop away from WiFi. I couldn\'t find a good way to **pause** the task without losing its progress',
+        'One task took too long and I had to move my laptop away from Wi-Fi. I couldn\'t find a good way to **pause** the task without losing its progress',
       ],
     },
   },
@@ -554,7 +554,7 @@ export const devLogEntries: DevLogEntry[] = [
       ],
       agentSuccesses: [
         '`backlog` enabled agents to run almost autonomously',
-        'Use of steering prompts to **pause** long running tasks (and record progress in `backlog`) to resume in future sessions',
+        'Use of steering prompts to **pause** long-running tasks (and record progress in `backlog`) to resume in future sessions',
       ],
       agentFailures: [
       ],
@@ -577,7 +577,7 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        'Completed **swept stroke** implemetation',
+        'Completed **swept stroke** implementation',
         'Reviewed **zoning** stage backlog tasks and divided into sub-tasks',
         'Completed **zoning** stage implementation',
       ],
@@ -647,7 +647,7 @@ export const devLogEntries: DevLogEntry[] = [
         'Created a custom `remote-exec` **skill** for agents to run profiling tests on the remote cluster',
         'Updated `nono` **sandbox** to allow **ssh** access to the cluster, using the appropriate profile',
         'Installed `zoning` tool on the remote cluster under the `ai-agent` account so that agents can run profiling tests',
-        'Added Github **SSH key** for agent to interact with git on remote server',
+        'Added a GitHub **SSH key** so the agent could use Git on the remote server',
       ],
       agentSuccesses: [
         'Created a robust agent **skill** with clear instructions and comprehensive checkpointing for slow-running tests',
@@ -695,7 +695,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-10-27',
     summary:
       'Reviewing and closing out outstanding, lower-priority backlog tasks',
-    models: ['opus-5.5', 'gpt-6.1-Sol'],
+    models: ['opus-5.5', 'gpt-6.1-sol'],
     metrics: {
       userMessages: 24,
       assistantMessages: 299,
@@ -704,13 +704,13 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        'Finished all outstanding `backlog`` tasks',
+        'Finished all outstanding `backlog` tasks',
         'Tried `GPT 6.1 Sol` as an alternative to `Opus 5.5` and found it to perform well (good code, time-efficient, and cost-efficient)',
         'Implemented initial arc **tortuosity** for swept stroke simulations'
       ],
       agentSuccesses: [
         'Identified where `backlog` tasks were redundant/ already completed by prior tasks and updated them appropriately',
-        'Implemented backlog tasks relatively independently, after asking the user clarifying quesitons',
+        'Implemented backlog tasks relatively independently, after asking the user clarifying questions',
         'Implemented **throwaway** code to compare different initial arc **tortuosity** methods',
         'Tested `walkthrough` extension to explain changes to swept stroke arc tortuosity (effective, but not cheap)',
       ],
@@ -759,7 +759,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-10-27',
     summary:
       'Implementing a minor fix, and exploring the parallelization scheme',
-    models: ['opus-5.5', 'gpt-6.1-Sol'],
+    models: ['opus-5.5', 'gpt-6.1-sol'],
     metrics: {
       userMessages: 2,
       assistantMessages: 44,
@@ -785,7 +785,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-10-28',
     summary:
       'More minor adjustments',
-    models: ['opus-5.5', 'gpt-6.1-Sol', 'gpt-6-astra'],
+    models: ['opus-5.5', 'gpt-6.1-sol', 'gpt-6-astra'],
     metrics: {
       userMessages: 11,
       assistantMessages: 444,
@@ -815,7 +815,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-10-29',
     summary:
       'More minor changes',
-    models: ['opus-5.5', 'gpt-6.1-Sol'],
+    models: ['opus-5.5', 'gpt-6.1-sol'],
     metrics: {
       userMessages: 15,
       assistantMessages: 569,
@@ -824,7 +824,7 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        'Created and exexcuted backlog tasks for a number of minor **infrastructure** improvements',
+        'Created and executed backlog tasks for a number of minor **infrastructure** improvements',
         'Added scripts to automatically generate visualizations using `paraview`',
         'Added new plots to show attachment statistics, including new antenna-gaine style plots',
       ],
@@ -844,7 +844,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-10-30',
     summary:
       'Investigating core code implementation',
-    models: ['gpt-6.1-Sol'],
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 16,
       assistantMessages: 378,
@@ -854,7 +854,7 @@ export const devLogEntries: DevLogEntry[] = [
     description: {
       keyChanges: [
         'Completed some miscellaneous/ minor backlog tasks (**infrastructure** improvements)',
-        'Used `/walkthrough` to explain key components of the code **core**, and instructed agents to describe the *actual implementaiton* not the documented or commented claims',
+        'Used `/walkthrough` to explain key components of the code **core**, and instructed agents to describe the *actual implementation* not the documented or commented claims',
         'Executed **test runs** on real, large-scale simulation data',
         'Adjusted initial attachment bisection algorithm to resolve issues',
       ],
@@ -877,8 +877,8 @@ export const devLogEntries: DevLogEntry[] = [
     title: 'Debugging initial attachment',
     date: '2026-11-02',
     summary:
-      'Debugging suprious results in the initial attachment stage',
-    models: ['gpt-6.1-Sol'],
+      'Debugging spurious results in the initial attachment stage',
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 5,
       assistantMessages: 119,
@@ -907,7 +907,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-11-03',
     summary:
       'Updating website portfolio pages',
-    models: ['gpt-6.1-Sol'],
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 2,
       assistantMessages: 15,
@@ -934,7 +934,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-11-03',
     summary:
       'Implemented many small improvements based on notes from using the code for a few days',
-    models: ['gpt-6.1-Sol'],
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 11,
       assistantMessages: 337,
@@ -960,7 +960,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-11-04',
     summary:
       'Improved logging formatting and fixed an issue',
-    models: ['gpt-6.1-Sol'],
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 6,
       assistantMessages: 205,
@@ -986,7 +986,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-11-05',
     summary:
       'Validating results and tidying up the repo',
-    models: ['gpt-6.1-Sol'],
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 13,
       assistantMessages: 388,
@@ -995,10 +995,10 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        'Validated that **results using the new code match the old code!** (quantatively and qualitatively)',
+        'Validated that **results using the new code match the old code!** (quantitatively and qualitatively)',
         'Compared performance with old code and predicted (very approximately) **new code is 2.8x faster than old code!**',
         'Updated warnings and checked for potential silent failures',
-        'Fixed failing tests (caused by yesterday\'s changes to make logs less verbose',
+        'Fixed failing tests (caused by yesterday\'s changes to make logs less verbose)',
         'Created a new `comment-only` **skill** to prevent git commits with changes to anything other than comments (for use when agents have been explicitly told to only edit comments)',
         'Re-factored comments in all `src/` Python files (using the new **skill**)',
       ],
@@ -1019,8 +1019,8 @@ export const devLogEntries: DevLogEntry[] = [
     title: 'Creating (and then deleting) a new volume integral method',
     date: '2026-11-05',
     summary:
-      'Testing and un-doing a new volume integral method (and some other stuff)',
-    models: ['gpt-6.1-Sol'],
+      'Testing and undoing a new volume integral method (and some other stuff)',
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 25,
       assistantMessages: 651,
@@ -1031,7 +1031,7 @@ export const devLogEntries: DevLogEntry[] = [
       keyChanges: [
         '(Having validated the legacy `volume-integral` method) brainstormed a new method that sub-divides cell contributions',
         'Created and implemented a `backlog` task for the new method',
-        'Ddebugged an issue with `Warp` compiling slowly for the new method', 
+        'Debugged an issue with `Warp` compiling slowly for the new method',
         'Implemented a number of small **infrastructure** improvements',
         'Investigated discrepancy between \'surface\' and \'Gauss\' methods for computing aircraft capacitance (confirmed that this is expected, and is not an issue)',
         'Ultimately, **removed** the new volume integration method as it was far too slow',
@@ -1041,7 +1041,7 @@ export const devLogEntries: DevLogEntry[] = [
         'Created and implemented the `backlog` task for the new method (this was essentially a one-shot task, which would otherwise have taken me several weeks, at least)',
         'Inspected code and identified likely cause of `warp` compilation issues (loop unrolling resulting in excessively large cache files)',
         '**Fixed** the compilation bug; `warp` now compiles the new module in under 2 seconds... but the method runs too slowly',
-        'This was a good case-study in using agents to create *\'throwaway\'* code for testing a complex idea quickly',
+        'This was a good case study in using agents to create *\'throwaway\'* code for testing a complex idea quickly',
       ],
       agentFailures: [
         '`Warp` crashed while **compiling** the new kernel after initial implementation; it would hang indefinitely',
@@ -1058,7 +1058,7 @@ export const devLogEntries: DevLogEntry[] = [
     date: '2026-11-09',
     summary:
       'One more attempt at an improved volume integral',
-    models: ['gpt-6.1-Sol'],
+    models: ['gpt-6.1-sol'],
     metrics: {
       userMessages: 16,
       assistantMessages: 300,
@@ -1283,7 +1283,7 @@ export const devLogEntries: DevLogEntry[] = [
     },
     description: {
       keyChanges: [
-        '*Used lab `Claude` subscription, so that I could use Claude Code **plan mode**',
+        'Used the lab\'s `Claude` subscription to access Claude Code **plan mode**',
         'Brainstormed and refined architecture for the end-to-end workflow',
         'Populated `backlog` with decisions and tasks (one task with 21 sub-tasks)',
       ],
@@ -1350,7 +1350,7 @@ export const devLogEntries: DevLogEntry[] = [
       agentFailures: [
         'I did not explain clearly to the agents that the new features should be part of the core codebase (not optional add-ons), so had to add the features into the main, automated, workflow',
         '`Sol 6.1` is a little obsessed with running full test suites every time it makes a change... this differs from previous models',
-        'Took a significant amount of worksohpping to refine the *mesh generation tool* into what I had intended',
+        'Took a significant amount of workshopping to refine the *mesh generation tool* into what I had intended',
         'CFD config initially did not produce the correct **output files**; this had to be corrected',
       ],
     },
@@ -1408,4 +1408,60 @@ export const devLogEntries: DevLogEntry[] = [
       ],
     },
   },
-]; 
+
+
+  {
+    slug: 'actuator-disk-throwaway',
+    title: 'Actuator Disk/ Rotorcraft Throwaway',
+    date: '2026-12-03',
+    summary:
+      'Low-effort attempt to test actuator disk/ rotorcraft model ideas',
+    models: ['gpt-6.2-sol', 'opus-5.5', 'gpt-6.2-astra'],
+    metrics: {
+      userMessages: 32,
+      assistantMessages: 1690,
+      toolCalls: 4031,
+      totalCostUsd: 35.5355,
+    },
+    description: {
+      keyChanges: [
+        'Combined `Claude`, `ChatGPT`, and `Pi` harnesses to brainstorm and implement a very complex codebase change',
+        'Implemented changes in a **git branch** to avoid messing up existing, functional codebase',
+        '**Rotorcraft workflow is yet to be tested...**',
+      ],
+      agentSuccesses: [
+        'After a day of discussing the plan, implemented a very complex architectural change to incorporate rotorcraft into the workflow',
+        'This is a change that would never have been possible without agentic AI.',
+      ],
+      agentFailures: [
+        'Not a failure as such, but this used up all of my Academic Claude weekly credits, MIT Enterprise ChatGPT daily credits, and over $30 of Parley credits',
+      ],
+    },
+  },
+
+
+  {
+    slug: 'portfolio-completion',
+    title: 'Finalize portfolio',
+    date: '2026-12-03',
+    summary:
+      'Finalizing project portfolio site',
+    models: ['gpt-6.2-sol'],
+    metrics: {
+      userMessages: 6,
+      assistantMessages: 57,
+      toolCalls: 104,
+      totalCostUsd: 1.4623,
+    },
+    description: {
+      keyChanges: [
+        'Added a new **wrap-up** page to summarize progress',
+        'Created tagged Git commit to mark project completion',
+      ],
+      agentSuccesses: [
+      ],
+      agentFailures: [
+      ],
+    },
+  },
+];

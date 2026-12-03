@@ -1,6 +1,19 @@
 ---
 import { resolvePath } from '../../lib/paths';
 
-// Preserve existing links while replacing the old Results placeholder.
-return Astro.redirect(resolvePath('/project/final-presentation'));
+// Keep the static redirect on the host that served this page.
+const destination = resolvePath('/project/final-presentation/');
 ---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="refresh" content={`0;url=${destination}`} />
+    <meta name="robots" content="noindex" />
+    <title>Final Presentation · Project</title>
+  </head>
+  <body>
+    <a href={destination}>Go to the final presentation</a>
+  </body>
+</html>

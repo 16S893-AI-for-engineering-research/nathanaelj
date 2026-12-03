@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MilestoneNavigation from '../../components/project/MilestoneNavigation.astro';
+import { resolvePath } from '../../lib/paths';
+import '../../styles/project.css';
+
+// Recorded CUDA transport-aircraft case: src/images/sim_results/RAM1c_log_files/summary.md.
+const timings = [
+  { label: 'Initial attachment', seconds: 896.769908, color: '#ffb84d' },
+  { label: 'Swept stroke', seconds: 400.234695, color: '#ff6633' },
+  { label: 'Zone mapping', seconds: 4.137622, color: '#f0e8dc' },
+];
+const totalSeconds = timings.reduce((sum, stage) => sum + stage.seconds, 0);
+const stats = [
+  { label: 'Minutes on CUDA', value: (totalSeconds / 60).toFixed(1) },
+  { label: 'Field orientations', value: '12,000' },
+  { label: 'Flow conditions', value: '5' },
+];
+const deliverySections = [
+  {
+    id: 'delivered-heading',
+    title: 'From proposal to toolkit',
+    items: [
+      { label: 'Core · Architecture', detail: 'Python + NVIDIA Warp on CPU and CUDA' },
+      { label: 'Core · Lightning simulation', detail: 'Initial attachment → swept stroke → zone mapping' },
+      { label: 'Research tooling', detail: 'Restartable stages, Slurm support, and user, developer, and theory guides' },
+    ],
+  },
+  {
+    id: 'stretch-heading',
+    title: 'Stretch Goals and Beyond',
+    items: [
+      { label: 'Stretch A · Electrostatics', detail: 'Implemented an integrated Laplace solver' },
+      { label: 'Stretch B · CFD', detail: 'Integrated SU2 for each flight condition' },
+      { label: 'Stretch C · Mesh generation', detail: 'Automated geometry cleanup and volume meshing' },
+      { label: 'Beyond · Terminal UI', detail: 'Built a TUI to manage and monitor simulation runs' },
+      { label: 'In progress · Actuator disk', detail: 'Started a throwaway actuator disk prototype to push the limits of the codebase' },
+    ],
+  },
+];
+---
+
+<BaseLayout title="Wrap Up · Project" description="Final project milestones and recorded performance for the aircraft lightning zoning toolkit.">
+  <div class="max-w-4xl mx-auto px-6 pt-16 pb-24">
+    <nav class="mb-10" aria-label="Breadcrumb" data-reveal="1">
+      <a href={resolvePath('/project')} class="font-mono text-xs uppercase tracking-wider">
+        <span aria-hidden="true">←</span> Back to Project Timeline
+      </a>
+    </nav>
+
+    <header class="project-detail-header" data-reveal="1">
+      <h1 class="text-4xl md:text-6xl font-display font-bold leading-[1.25] pb-3 mb-2">Wrap Up</h1>
+      <time datetime="2026-12" class="font-mono text-xs uppercase tracking-widest text-void-400 block">December 2026</time>
+    </header>
+
+    <article class="mt-10 space-y-10" data-reveal="2">
+      <section aria-labelledby="run-heading">
+        <h2 id="run-heading" class="text-2xl md:text-3xl leading-snug mb-1">One recorded transport-aircraft run</h2>
+        <div class="text-sm text-void-300 mb-4"><a href={`${resolvePath('/project/final-presentation')}#9`}>9 November 2026</a> · Lightning stages only; excludes meshing, electrostatics, and CFD.</div>
+        <dl class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+          {stats.map(({ label, value }, index) => (
+            <div class:list={['stat', { 'col-span-2 sm:col-span-1 stat-primary': index === 0 }]}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+        <figure class="mt-4">
+          <div class="timing-bar" aria-hidden="true">
+            {timings.map(({ seconds, color }) => <span style={{ width: `${100 * seconds / totalSeconds}%`, backgroundColor: color }}></span>)}
+          </div>
+          <figcaption>
+            <ul class="flex flex-wrap gap-x-5 gap-y-2 mt-3 text-sm text-void-200">
+              {timings.map(({ label, seconds, color }) => (
+                <li class="flex items-center gap-2">
+                  <span class="swatch" style={{ backgroundColor: color }} aria-hidden="true"></span>
+                  {label} <strong class="font-mono">{seconds.toFixed(1)}&nbsp;s</strong>
+                </li>
+              ))}
+            </ul>
+          </figcaption>
+        </figure>
+        <ul class="mt-4 space-y-1 text-sm text-void-300">
+          <li><a href={resolvePath('/dev-log/bug-fixing')}>≈2.8× speedup over the pre-AI code</a> · rough dev-log estimate</li>
+          <li><a href={`${resolvePath('/project/final-presentation')}#10`}>Agreement with the pre-AI code</a> · not independent physical validation</li>
+        </ul>
+        <aside class="mt-4 border-l-2 border-solar/70 pl-3 text-sm text-void-200">
+          All stages have since been implemented, and run in <strong>under 4 hours</strong>; this is a major breakthrough!
+        </aside>
+      </section>
+
+      {deliverySections.map(({ id, title, items }) => (
+        <section aria-labelledby={id}>
+          <h2 id={id} class="text-2xl md:text-3xl leading-snug mb-4">{title}</h2>
+          <dl class="delivery-grid grid gap-px sm:grid-cols-2">
+            {items.map(({ label, detail }) => (
+              <div class="bg-void-950 px-4 py-3">
+                <dt class="font-mono text-xs uppercase tracking-wider text-solar-light mb-1">{label}</dt>
+                <dd class="text-sm leading-relaxed text-void-200">{detail}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      ))}
+
+      <ul class="flex flex-wrap gap-x-5 gap-y-2 font-mono text-xs">
+        <li><a href={resolvePath('/project/proposal')}>Original proposal</a></li>
+        <li><a href={resolvePath('/dev-log/full-workflow-3')}>End-to-end workflow log</a></li>
+        <li><a href={resolvePath('/dev-log/docs-site')}>Documentation log</a></li>
+      </ul>
+    </article>
+
+    <MilestoneNavigation currentSlug="/project/wrap-up" />
+  </div>
+</BaseLayout>
+
+<style>
+  .stat {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 0.25rem;
+    padding: 0.875rem 1rem;
+    border: 1px solid var(--color-border);
+    background: #140f0a;
+  }
+  .stat-primary {
+    border-color: var(--color-border-active);
+    background: linear-gradient(130deg, #28190b, #140f0a);
+  }
+  .stat dt {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+  }
+  .stat dd {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: clamp(1.625rem, 4.5vw, 2.75rem);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    color: var(--color-solar-light);
+  }
+  .timing-bar {
+    display: flex;
+    height: 0.5rem;
+    background: #140f0a;
+  }
+  .swatch {
+    width: 0.5rem;
+    height: 0.5rem;
+    flex: none;
+  }
+  .delivery-grid {
+    border: 1px solid var(--color-border);
+    background: var(--color-border);
+  }
+</style>

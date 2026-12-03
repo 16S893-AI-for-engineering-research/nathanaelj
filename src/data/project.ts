@@ -75,4 +75,14 @@ export const projectMilestones: ProjectMilestone[] = [
     stage: 'Phase 06',
     status: 'completed',
   },
+  {
+    number: 7,
+    title: 'Wrap Up',
+    tagline: 'What shipped, what it took to run, and what remains unverified',
+    date: 'December 2026',
+    summary: '',
+    slug: '/project/wrap-up',
+    stage: 'Phase 07',
+    status: 'completed',
+  },
 ];

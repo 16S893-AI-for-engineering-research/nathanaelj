@@ -74,17 +74,17 @@ import '../../styles/devlog.css';
           <li>Reviewed the plan and <strong>corrected</strong> the figure <strong>styling</strong> using <code class="dl-code">Haiku 4.6</code> <span class="text-void-400">(Using Haiku was a bad idea)</span></li>
           <li>Cleaned up the <strong>plan</strong> using <code class="dl-code">GPT 5.6 Terra</code></li>
           <li><strong>Implemented</strong> the plan (first pass) using <code class="dl-code">GPT 5.6 Terra</code></li>
-          <li>Reviewed results and noticed <strong>small discrepancy</strong>. Asked <code class="dl-code">Terra</code> to review</li>
+          <li>Reviewed results and noticed a <strong>small discrepancy</strong>. Asked <code class="dl-code">Terra</code> to review</li>
         </ol>
 
         <figure class="mt-4 mb-4 w-3/4 mx-auto">
           <img
             src={discrepancySrc.src}
-            alt="First pass reproduction, with discrepancy (black: original, colors: reproduction)"
+            alt="First-pass reproduction with a discrepancy (black: original, colors: reproduction)"
             class="w-full border border-void-600"
           />
           <figcaption class="mt-2 font-mono text-xs text-void-400 uppercase tracking-wider text-center">
-            First pass reproduction, with discrepancy (black: original, colors: reproduction)
+            First-pass reproduction with a discrepancy (black: original, colors: reproduction)
           </figcaption>
         </figure>
 
@@ -124,7 +124,7 @@ import '../../styles/devlog.css';
         </h2>
 
         <p class="text-void-200 text-base md:text-lg leading-relaxed mb-4">
-          This assignment proved that agents can be a very <strong>powerful tool for reproducing work</strong> and implementing well-described physics models. They are also useful for identifying gaps in literature that would prevent reproduction. I spent a good amount of time checking that the agent was correct that there wasn't sufficient information to reproduce the figure.
+          This assignment proved that agents can be a very <strong>powerful tool for reproducing work</strong> and implementing well-described physics models. They are also useful for identifying gaps in the literature that can prevent reproduction. I spent a good amount of time checking whether the available information was sufficient to reproduce the figure.
           <br/><br/>The reproduced figure does mostly match the original figure, except for a <strong>small discrepancy</strong> that can be attributed to the papers' lack of a complete description of how the figure was produced.
           <br/><br/>I plan to spend more time experimenting with <strong>skills</strong> (especially <code class="dl-code">tdd</code> and <code class="dl-code">grill-me-docs</code>), and <strong>sandboxing</strong>. In particular, I should create new <code class="dl-code">nono</code> profiles that allow read access to <code class="dl-code">uv</code> and other tools that I want my agents to be able to use. I'd also like to explore <code class="dl-code">backlog.md</code> and other tools for managing <strong>sub-agents</strong> for my more complex project ambitions.
         </p>

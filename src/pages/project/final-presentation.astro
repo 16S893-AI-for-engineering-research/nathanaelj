@@ -7,6 +7,7 @@ import DevelopmentWorkflow from '../../components/project/DevelopmentWorkflow.as
 import CostPerTokenChart from '../../components/project/CostPerTokenChart.astro';
 import LightningProcessAnimation from '../../components/project/LightningProcessAnimation.astro';
 import { presentationGeometry } from '../../lib/presentationGeometry';
+import { resolvePath } from '../../lib/paths';
 import '../../styles/final-presentation.css';
 import ram1 from '../../images/sim_results/RAM1c_zoning.png';
 import ram2 from '../../images/sim_results/RAM2_zoning.png';
@@ -228,9 +229,24 @@ const mappingX = sweptX + widths[1] + 4;
       <FinalSlide title="One thing to adopt" class="adopt-slide">
         <h2>One thing to adopt</h2>
         <p class="adopt-statement">Try making <em>throwaway tools</em><br />that you would never<br />have attempted before...</p>
+        <a class="wrap-up-link" href={resolvePath('/project/wrap-up')}>Project Wrap Up <span aria-hidden="true">→</span></a>
       </FinalSlide>
     </div>
     <FinalDeckControls />
     <noscript><p style="position: fixed; bottom: 60px; left: 24px; font-size: 16px; background: white;">Enable JavaScript to navigate this presentation.</p></noscript>
   </div>
 </BaseLayout>
+
+<style>
+  .final-deck .wrap-up-link {
+    align-self: flex-start;
+    margin-top: 1.5rem;
+    color: #863c11;
+    font-size: 1.5rem;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .final-deck .wrap-up-link:hover {
+    color: #602509;
+  }
+</style>

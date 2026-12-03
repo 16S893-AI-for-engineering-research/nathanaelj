@@ -4,6 +4,7 @@ import '@styles/presentations.css';
 
 import { presentations } from '@data/presentations';
 import { sortByDateDesc } from '@lib/presentations';
+import { resolvePath } from '@lib/paths';
 
 import PresentationCard from '@components/presentations/PresentationCard.astro';
 
@@ -24,17 +25,14 @@ const decks = sortByDateDesc(presentations);
       </p>
     </header>
 
-    <!-- ===== Deck list ===== -->
-    {decks.length > 0 ? (
+    <a href={resolvePath('/project/final-presentation')} class="inline-block mt-8" data-reveal="2">
+      Aircraft Lightning Zoning · Final Presentation <span aria-hidden="true">→</span>
+    </a>
+
+    {decks.length > 0 && (
       <ul class="pv-list" data-reveal="2">
         {decks.map((deck, index) => <PresentationCard presentation={deck} index={index} />)}
       </ul>
-    ) : (
-      <div class="pv-empty mt-8" data-reveal="2">
-        <div class="pv-empty__icon">🎞️</div>
-        <h2 class="text-lg" style="margin-top:0;">No presentations yet</h2>
-        <p class="text-void-400 text-sm mb-0">Check back once the project is underway.</p>
-      </div>
     )}
 
   </div>
