@@ -1,10 +1,10 @@
 # 16.S897 — AI Agents for Engineering Research
 
-[![Deploy to GitHub Pages](https://github.com/16S897-AI-for-engineering-research/nathanaelj/actions/workflows/deploy.yml/badge.svg)](https://github.com/16S897-AI-for-engineering-research/nathanaelj/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/16S893-AI-for-engineering-research/nathanaelj/actions/workflows/deploy.yml/badge.svg)](https://github.com/16S893-AI-for-engineering-research/nathanaelj/actions/workflows/deploy.yml)
 
 Personal portfolio site for MIT's *16.S897 — AI Agents for Engineering Research*.
 
-🌐 **Live site:** <https://16s897-ai-for-engineering-research.github.io/nathanaelj/>
+🌐 **Live site:** <https://16s893-ai-for-engineering-research.github.io/nathanaelj/>
 
 ---
 
